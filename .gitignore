@@ -1,0 +1,3 @@
+review-package.html
+*.pyc
+__pycache__/
