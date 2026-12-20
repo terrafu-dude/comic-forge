@@ -40,12 +40,12 @@ STATUS: DRAFT
 - **Gag beat:** ten — the reader expects a profound final complaint; it's a height complaint. Misdirect peaks.
 
 ### Panel 4 — KETSU (surprise reveal)
-- **Scene/setting:** Close-up on the clipboard, new angle; Mort small at the edge of frame.
+- **Scene/setting:** Same office, wider angle than P1–P3; the desk seen from the side so the chair and Mort are both in frame.
 - **Characters present:** Mort
-- **Action (what is SEEN):** Close-up of the clipboard in neat handwriting: "FEEDBACK: scythe too tall — ACTION: order shorter scythe — FOLLOW UP: soon." At the frame edge, Mort measures his old tall scythe with a tape measure, determined little expression.
+- **Action (what is SEEN):** Mort sets the quill down, flips the clipboard face-down (writing hidden), and stands. He hefts the very tall scythe onto the desk, pulls out a tiny hand saw, and begins solemnly sawing the shaft shorter — determined little expression, candle flame leaning in like it's applauding. The empty chair's cushion stays dented, as if the guest is still waiting for the follow-up.
 - **Dialogue:**
   - Mort: "This has been escalated."
-- **Gag beat:** ketsu — the punch: death is customer service, and the trivial complaint gets full corporate sincerity. No explanation line — the clipboard says it.
+- **Gag beat:** ketsu — the punch: death is customer service, and the trivial complaint gets full corporate sincerity. The follow-up isn't scheduled, it's already underway — saw in hand. No text anywhere; the sawing sells the escalation.
 
 ---
 
@@ -55,8 +55,8 @@ STATUS: DRAFT
 - [x] No explanation lines in P4.
 - [x] 6 dialogue lines, 40 words total; ≤2 bubbles and ≤15 words in every panel (P2: 13, P3: 13).
 - [x] 1 on-panel character; the soul is an off-screen voice + a dented cushion — no new on-panel characters.
-- [x] P4 composition differs: clipboard close-up vs. the office medium of P1–P3.
-- [x] Every action line renderable — the invisible guest is shown (dented cushion), not described.
+- [x] P4 composition differs: wide side angle of Mort sawing the scythe vs. the office medium of P1–P3.
+- [x] Every action line renderable — the invisible guest is shown (dented cushion), not described; no legible text required anywhere.
 - [x] Gag derives from Mort's behavioral rule: every moment is a review cycle; feedback is always taken seriously and escalated.
 
 **Audit:** 6 dialogue lines · 40 words · 1 on-panel character (Mort) + off-screen voice · hard misdirect reveals in P4 · gag from Mort's rule.
@@ -67,4 +67,11 @@ STATUS: DRAFT
 - Identity block: copy verbatim from `streams/spooky/characters.md` (Mort). One character in-panel, one block.
 - Scene block: reuse the front-matter scene block verbatim across all 4 panels.
 - Prompt part 4: the spooky stream style block + global guard `no text, no labels, no arrows, no watermark.`
-- On-screen text: P4 clipboard note must be quoted exactly as it appears in the action line (render or overlay).
+- On-screen text: NONE anywhere in the strip. P4 clipboard is flipped face-down; no note, no labels, no overlays.
+
+---
+
+## Change note (2026-12-20, rework option A — t_ef10689a)
+- P4 rewritten: old staging relied on legible clipboard handwriting ("FEEDBACK: scythe too tall…") + tape measure — on-screen text, unstageable. New staging is pure physical business: clipboard flipped face-down, Mort solemnly saws the tall scythe shorter while the cushion stays dented. Same dialogue line; punchline (gentle performance-review reversal / trivial complaint gets full corporate sincerity) unchanged.
+- Panels 1–3 untouched. No nudge needed in P3's exit line ("The scythe. It's… very tall.") — the complaint already sets up the sawing payoff.
+- Audit checklist + FLUX handoff on-screen-text line updated to match.
