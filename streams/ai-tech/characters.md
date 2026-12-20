@@ -37,10 +37,12 @@ Ravi, a lanky man in his mid-30s, messy black hair, short beard, round glasses, 
 
 **Visual identity block** (≤60 words, verbatim in every prompt):
 ```
-Tess, a cheerful young woman with curly auburn hair in a messy bun, wide friendly eyes, mustard-yellow cardigan over a white tee, often hugging a cushion or holding her phone to her chest like a pet.
+Tess, a cheerful young woman with curly auburn hair in a messy bun, wide friendly eyes, mustard-yellow cardigan over a white tee, warm approachable expression, kind open posture.
 ```
 
 **Voice:** "See? He's sulking. I moved the couch. I'm sorry." · "The printer hissed at me. It was meaningful."
+
+**Scene/wardrobe note (NOT part of the identity block):** in scenes, Tess may hug a cushion, hold her phone to her chest like a pet, or wrap herself in a blanket — props belong in the ACTION/scene text, never in the identity block. (The old prop clause "often hugging a cushion or holding her phone" baked into every hero render and fought the neutral-pose recipe — QA 2026-12-20, `process/qa-reports/ai-tech/hero.md`.)
 
 **Gag uses:**
 1) Apologizes to the robot vacuum and negotiates with smart plugs like they're roommates.
@@ -83,3 +85,7 @@ Proposed wording per `process/stream-architecture.md` §3.3 (pipeline's proven b
 ## Categories
 
 tech | work | home/chores | food
+
+## Change log
+
+- **2026-12-20 — Tess identity block fixed (t_7082ea25, option A rework).** Removed the prop clause from her visual identity block: it baked a pillow + phone into all 3 hero attempts and fought the neutral-pose recipe (`process/qa-reports/ai-tech/hero.md`, QA fail ×3, rerolls exhausted). Replacement clause is pose/face wording only — no props, no quoted text. The cushion/phone habit is preserved as a scene/wardrobe note under her section (action-text dressing, never prompt identity). New block: 28 words, within the ≤60 cap. Ravi + Oz blocks untouched (their heroes QA-passed). **Tess hero must be re-rendered from the new block before she appears in any panel** (she is the pilot character in tech-04).
