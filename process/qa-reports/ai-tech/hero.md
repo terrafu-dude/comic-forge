@@ -14,7 +14,7 @@ Identity match (tall stoic 40s, shaved head, neat goatee, navy zip-up, dark trou
 flat unimpressed eyes, arms at sides) ✓ · one person ✓ · anatomy ✓ · no text ✓ ·
 full body head-to-toe on plain light-gray background ✓.
 
-## tess — FAIL ×3, rerolls exhausted (§4 escalation) (render `streams/ai-tech/renders/hero/tess.png` = attempt 3)
+## tess — FAIL ×3, rerolls exhausted (§4 escalation) (render `streams/ai-tech/renders/hero/tess.png` = attempt 3) — SUPERSEDED, see re-render section below
 - Attempt 1 (seed 2026122002): fail — framing cropped at upper thighs; non-neutral pose
   (hugging cushion + holding phone).
 - Attempt 2 (seed 2026122004, changed action text: arms at sides, no props): fail —
@@ -37,3 +37,26 @@ pose" hero recipe and the identity block wording. Coder cannot edit the bible (�
 
 Note: failed attempt images were overwritten in place at the same path (§8.3 has no
 attempt suffix); attempts are exactly reproducible from seed + prompt_sha + workflow (§3).
+
+## tess — RE-RENDER PASS (seed 2026122019, render `streams/ai-tech/renders/hero/tess.png`) — 2026-12-20, task t_8fafec49
+
+Re-render after David's option-A rework (commit a4df328) replaced the prop clause with the
+new 28-word prop-free identity block — §4 escalation option 1 executed. New prompt cycle
+(identity block changed → new recipe prompt; old-cycle seeds 2026122002/04/05 never reused).
+Full attempt history: `process/seed-log.jsonl` (stream=ai-tech, strip=hero).
+
+- Attempt 1 (seed 2026122018, §2 recipe prompt verbatim): fail — framing cropped at the
+  hips (no legs/feet); everything else passed (identity ✓, NO props, no text, one person,
+  style ✓). Reroll: changed action text (explicit full-body framing clause), new seed,
+  negative ladder attempt 2.
+- Attempt 2 (seed 2026122019): **PASS** — identity vs NEW block ✓ (curly auburn messy bun,
+  wide friendly eyes, mustard-yellow cardigan over white tee, warm approachable expression,
+  kind open posture) · **no baked props** (pillow/phone gone — hands relaxed at her sides) ·
+  one person ✓ · anatomy ✓ · no text/labels/watermarks ✓ · plain light background ✓ ·
+  full body head-to-toe in neutral standing pose ✓ · style ✓.
+
+Observation (not a QA blocker): lower-body wardrobe (denim shorts, sneakers) is not
+specified in the identity block; FLUX defaulted to neutral choices. If canonical lower-body
+dress matters for panel consistency, writer can extend the block (≤60-word cap has room).
+
+Tess hero is now canonical → cleared for tech-04 (pilot) once the scene block lands.
