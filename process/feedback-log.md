@@ -15,3 +15,4 @@ character/pattern twice) → doc update required; record it as
 |---|---|---|---|---|
 | 2026-12-19 | pilot-01..05 | review | "focus on poilt thats more niche based, maybe base it off technogly, such as AI," | premise-mix |
 | 2026-12-19 | — | review | "I would like for you to be able to many many niche strips, so many content streams and keep them all consistant. so a AI one will have it's set of characts / plots seperate from anouther nich which might be spooky characrts or a cute axolotial." | premise-mix |
+| 2026-12-20 | tech-001/spooky-003/axo-005 | escalation | "A" (option A: physically-staged rework, no pipeline upgrade) | stageability |

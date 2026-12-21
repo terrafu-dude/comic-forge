@@ -37,7 +37,7 @@ Ravi, a lanky man in his mid-30s, messy black hair, short beard, round glasses, 
 
 **Visual identity block** (≤60 words, verbatim in every prompt):
 ```
-Tess, a cheerful young woman with curly auburn hair in a messy bun, wide friendly eyes, mustard-yellow cardigan over a white tee, warm approachable expression, kind open posture.
+Tess, a cheerful young woman with curly auburn hair in a messy bun, wide friendly eyes, mustard-yellow cardigan over a white tee, kind open posture.
 ```
 
 **Voice:** "See? He's sulking. I moved the couch. I'm sorry." · "The printer hissed at me. It was meaningful."
@@ -88,4 +88,5 @@ tech | work | home/chores | food
 
 ## Change log
 
-- **2026-12-20 — Tess identity block fixed (t_7082ea25, option A rework).** Removed the prop clause from her visual identity block: it baked a pillow + phone into all 3 hero attempts and fought the neutral-pose recipe (`process/qa-reports/ai-tech/hero.md`, QA fail ×3, rerolls exhausted). Replacement clause is pose/face wording only — no props, no quoted text. The cushion/phone habit is preserved as a scene/wardrobe note under her section (action-text dressing, never prompt identity). New block: 28 words, within the ≤60 cap. Ravi + Oz blocks untouched (their heroes QA-passed). **Tess hero must be re-rendered from the new block before she appears in any panel** (she is the pilot character in tech-04).
+- **2026-12-20 — Tess identity block fixed (t_7082ea25, option A rework).** Removed the prop clause from her visual identity block: it baked a pillow + phone into all 3 hero attempts and fought the neutral-pose recipe (`process/qa-reports/ai-tech/hero.md`, QA fail ×3, rerolls exhausted). Replacement clause is pose/face wording only — no props, no quoted text. The cushion/phone habit is preserved as a scene/wardrobe note under her section (action-text dressing, never prompt identity). Ravi + Oz blocks untouched (their heroes QA-passed). **Tess hero re-rendered from the new block: PASS (059d229, seed 2026122019).**
+- **2026-12-20 — Tess expression clause removed (tech-04 QA diagnosis, option a).** Removed "warm approachable expression" from her identity block: schnell smiled in 10/10 tech-04 renders despite action-text expression overrides (`process/qa-reports/ai-tech/tech-04.md`). Expression = state, not identity — same principle as the prop-clause fix above. Hair/eyes/wardrobe kept. Block now 25 words. P2–P4 re-render with expressions staged in action text + physical staging (option b folded in); P1's PASS render stays. Fallback if smiles persist: drop "cheerful" next.

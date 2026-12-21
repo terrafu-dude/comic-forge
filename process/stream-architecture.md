@@ -123,6 +123,11 @@ Every stream bible MUST contain, in order:
 
 - Identity blocks live ONLY in the stream's bible; copied **verbatim** into every panel
   prompt featuring that character (unchanged rule from image-pipeline §1).
+- **No quoted text in any identity block.** Quoted strings inside an identity block leak
+  into renders as lettering/watermarks (axo-005 QA 2026-12-20,
+  `process/qa-reports/axolotl/axo-005.md`: "evidence."/"@VIDENCE" in 4 of 9 Sprout
+  attempts). Describe props in plain words; quotes belong in voice lines and script
+  prose only, never inside the fenced identity block.
 - **Never borrow a block across streams** — not even "as a starting point". A character
   reused across niches must be re-authored in the new stream's bible with a new block.
 - Max 2 characters per strip (global rule, unchanged). First names only in prompts.

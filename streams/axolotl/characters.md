@@ -2,6 +2,8 @@
 
 Task: t_3e83edec · Status: DELIVERED (GATE 1 pending — nothing renders) · Upstream: `process/stream-architecture.md` §3.1/§5.3, `research/gag-structures.md`.
 
+**Changelog:** 2026-12-20 (t_8afe2297, rework option A) — Sprout identity block reworded: removed the quoted phrase `he calls "evidence."` → `he keeps close, revering it as a sacred relic.` Cause: axo-005 render QA (`process/qa-reports/axolotl/axo-005.md`) — quoted text in identity blocks leaks into renders as lettering ("evidence.", "@VIDENCE" watermarks, 4 of 9 Sprout attempts). Standing rule added to `process/stream-architecture.md` §3.2: NO quoted text in any identity block. Sprout hero ref must be re-rendered with the corrected block (old hero was rendered pre-fix).
+
 - **slug:** axolotl · **prefix:** axo · **status:** planning
 - **Niche/tone:** axolotl tank life as a small town — cute, gentle, slapstick-adjacent. The aquascape is the neighborhood: driftwood skyline, pellet economy, filter-current weather.
 
@@ -49,7 +51,7 @@ Mochi, a plump pastel-peach axolotl with a round belly and wide gentle face, six
 **Visual identity block** (≤60 words, verbatim in every prompt):
 
 ```
-Sprout, a lean pale-lavender axolotl with large earnest eyes always aimed upward at the waterline, mint-tipped external gills springing up like fresh shoots, stubby limbs, slender tail with one dark stripe. He regenerates anything he loses, which he considers divine proof. Signature: a smooth grey pebble he calls "evidence."
+Sprout, a lean pale-lavender axolotl with large earnest eyes always aimed upward at the waterline, mint-tipped external gills springing up like fresh shoots, stubby limbs, slender tail with one dark stripe. He regenerates anything he loses, which he considers divine proof. Signature: a smooth grey pebble he keeps close, revering it as a sacred relic.
 ```
 
 **Voice:** "The Surface is a myth. The light up there is just the tank showing off." · "Every myth begins as somebody's first question. Mine is: why is the ceiling wet?"
